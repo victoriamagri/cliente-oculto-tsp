@@ -1,0 +1,1162 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Cliente Oculto TSP</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--mute:#5f6b7a;--line:#e3e7ec;--acc:#0b6bcb;--acc2:#e8f1fb;--warn:#8a5a00;--warnbg:#fff6e0;--own:#6b3fa0;--ownbg:#f1eafa;--ok:#1a7a42;--onacc:#ffffff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151b;--card:#1b2029;--ink:#e6e9ee;--mute:#9aa5b4;--line:#2c3340;--acc:#5aa2ef;--acc2:#1d2b3d;--warn:#f0c060;--warnbg:#2e2614;--own:#c4a3ee;--ownbg:#2a2238;--ok:#5fd08f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151b;--card:#1b2029;--ink:#e6e9ee;--mute:#9aa5b4;--line:#2c3340;--acc:#5aa2ef;--acc2:#1d2b3d;--warn:#f0c060;--warnbg:#2e2614;--own:#c4a3ee;--ownbg:#2a2238;--ok:#5fd08f;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding-block:24px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{margin:0 0 4px;font-size:24px}.sub{color:var(--mute);margin:0 0 18px}
+.top{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:18px}
+.top a{color:var(--acc)}.top ul{margin:6px 0 0;padding-left:18px;columns:2;column-gap:28px}@media(max-width:640px){.top ul{columns:1}}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}.bar input{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+.bar button{padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer;font:inherit}.bar button.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}@media(max-width:400px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.card header{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}.num{color:var(--mute);font-size:12px}.card h2{margin:0;font-size:18px}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;background:var(--acc2);color:var(--acc)}.tag-o{background:var(--ownbg);color:var(--own)}.dates{margin-left:auto;color:var(--mute);font-size:13px}
+h3{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:12px 0 4px}
+.f{display:grid;grid-template-columns:120px 1fr auto;gap:8px;align-items:center;padding:5px 0;border-bottom:1px dashed var(--line)}
+.fl{color:var(--mute);font-size:13px}.fv{word-break:break-word;min-width:0}@media(max-width:400px){.f{grid-template-columns:1fr auto}.fl{grid-column:1/-1}}
+.cp{font:12px system-ui;border:1px solid var(--line);background:transparent;color:var(--acc);border-radius:6px;padding:3px 8px;cursor:pointer}.cp.ok{color:var(--ok);border-color:var(--ok)}.cp:focus-visible,.btn:focus-visible,.bar button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.obs{background:var(--warnbg);color:var(--warn);padding:6px 10px;border-radius:8px;font-size:13px;margin:10px 0 0}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.btn{background:var(--acc);color:var(--onacc);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+.btn2{font:inherit;background:var(--card);color:var(--acc);border:1px solid var(--acc);cursor:pointer;padding:8px 12px;border-radius:8px}
+details{margin-top:8px}summary{cursor:pointer;color:var(--mute);font-size:13px}pre{white-space:pre-wrap;font:13px/1.45 system-ui;background:var(--bg);padding:10px;border-radius:8px;border:1px solid var(--line)}
+</style></head><body><div class="wrap">
+<h1>Cliente Oculto · Trancoso Spot (TSP)</h1>
+<p class="sub">Estadias entre sex 04/12 e seg 07/12/2026 · 28 cards (21 reservas + 7 usos do proprietário)</p>
+<div class="top"><strong>Formulário:</strong> <a href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">https://app.pipefy.com/public/form/uTid74QB</a> (Pipefy · PIPE 12 – Processo Cliente Oculto)<br>
+Cada card traz os 3 campos de identificação do formulário já com o valor certo. O resto do checklist a pessoa preenche no próprio Pipefy:
+<ul><li>Identidade visual do imóvel <small>(6 perguntas)</small></li><li>Funcionamento (TV, ar, chuveiro, wi-fi, eletros, lâmpadas) <small>(6 perguntas)</small></li><li>Avaliação da manutenção (notas 1 a 5) <small>(6 perguntas)</small></li><li>Avaliação da limpeza (notas 1 a 5) <small>(8 perguntas)</small></li><li>Avaliação do enxoval <small>(7 perguntas)</small></li><li>Amenities e itens rotativos <small>(3 perguntas)</small></li><li>Avaliação do anúncio (notas 1 a 5) <small>(4 perguntas)</small></li><li>Comunicação da franquia (notas 1 a 5) <small>(3 perguntas)</small></li></ul></div>
+<div class="bar"><input id="q" aria-label="Buscar" placeholder="Buscar por imóvel ou nome…"><button data-f="all" class="on">Todos</button><button data-f="res">Reservas</button><button data-f="owner">Uso do proprietário</button></div>
+<div class="grid" id="g">
+<article class="card" data-q="tsp0006 tatiana barros de andrade mello gonçalves de souza reserva" data-tipo="res">
+ <header><span class="num">01</span><h2>TSP0006</h2><span class="tag ">Reserva</span><span class="dates">04/12 → 06/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Tatiana Barros de Andrade Mello Gonçalves de Souza</span><button class="cp" data-v="Tatiana Barros de Andrade Mello Gonçalves de Souza">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">06/12/2026</span><button class="cp" data-v="06/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0006</span><button class="cp" data-v="TSP0006">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Tatiana, tudo bem?
+
+Você tem uma estadia no imóvel TSP0006 da Seazone (check-in 04/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Tatiana Barros de Andrade Mello Gonçalves de Souza
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0006
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Tatiana, tudo bem?
+
+Você tem uma estadia no imóvel TSP0006 da Seazone (check-in 04/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Tatiana Barros de Andrade Mello Gonçalves de Souza
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0006
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0007 magno pedro salviano de morais reserva" data-tipo="res">
+ <header><span class="num">02</span><h2>TSP0007</h2><span class="tag ">Reserva</span><span class="dates">04/12 → 06/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Magno Pedro Salviano de Morais</span><button class="cp" data-v="Magno Pedro Salviano de Morais">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">06/12/2026</span><button class="cp" data-v="06/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0007</span><button class="cp" data-v="TSP0007">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Magno, tudo bem?
+
+Você tem uma estadia no imóvel TSP0007 da Seazone (check-in 04/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Magno Pedro Salviano de Morais
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0007
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Magno, tudo bem?
+
+Você tem uma estadia no imóvel TSP0007 da Seazone (check-in 04/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Magno Pedro Salviano de Morais
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0007
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0009 peter peter reserva" data-tipo="res">
+ <header><span class="num">03</span><h2>TSP0009</h2><span class="tag ">Reserva</span><span class="dates">03/12 → 06/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Peter Peter</span><button class="cp" data-v="Peter Peter">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">06/12/2026</span><button class="cp" data-v="06/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0009</span><button class="cp" data-v="TSP0009">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Peter, tudo bem?
+
+Você tem uma estadia no imóvel TSP0009 da Seazone (check-in 03/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Peter Peter
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0009
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Peter, tudo bem?
+
+Você tem uma estadia no imóvel TSP0009 da Seazone (check-in 03/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Peter Peter
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0009
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0011 michael fett reserva" data-tipo="res">
+ <header><span class="num">04</span><h2>TSP0011</h2><span class="tag ">Reserva</span><span class="dates">03/12 → 06/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Michael Fett</span><button class="cp" data-v="Michael Fett">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">06/12/2026</span><button class="cp" data-v="06/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0011</span><button class="cp" data-v="TSP0011">copiar</button></div>
+ <p class="obs">⚠ Depois foi para o TSP0017</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Michael, tudo bem?
+
+Você tem uma estadia no imóvel TSP0011 da Seazone (check-in 03/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Michael Fett
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0011
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Michael, tudo bem?
+
+Você tem uma estadia no imóvel TSP0011 da Seazone (check-in 03/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Michael Fett
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0011
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0020 wsp empreendimentos e participações ltda reserva" data-tipo="res">
+ <header><span class="num">05</span><h2>TSP0020</h2><span class="tag ">Reserva</span><span class="dates">04/12 → 06/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">WSP Empreendimentos e Participações Ltda</span><button class="cp" data-v="WSP Empreendimentos e Participações Ltda">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">06/12/2026</span><button class="cp" data-v="06/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0020</span><button class="cp" data-v="TSP0020">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá, tudo bem?
+
+Você tem uma estadia no imóvel TSP0020 da Seazone (check-in 04/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: WSP Empreendimentos e Participações Ltda
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0020
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá, tudo bem?
+
+Você tem uma estadia no imóvel TSP0020 da Seazone (check-in 04/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: WSP Empreendimentos e Participações Ltda
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0020
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0002 iara moraes reserva" data-tipo="res">
+ <header><span class="num">06</span><h2>TSP0002</h2><span class="tag ">Reserva</span><span class="dates">02/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Iara Moraes</span><button class="cp" data-v="Iara Moraes">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0002</span><button class="cp" data-v="TSP0002">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Iara, tudo bem?
+
+Você tem uma estadia no imóvel TSP0002 da Seazone (check-in 02/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Iara Moraes
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0002
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Iara, tudo bem?
+
+Você tem uma estadia no imóvel TSP0002 da Seazone (check-in 02/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Iara Moraes
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0002
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0003 bruno eduardo benetti reserva" data-tipo="res">
+ <header><span class="num">07</span><h2>TSP0003</h2><span class="tag ">Reserva</span><span class="dates">03/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Bruno Eduardo Benetti</span><button class="cp" data-v="Bruno Eduardo Benetti">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0003</span><button class="cp" data-v="TSP0003">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Bruno, tudo bem?
+
+Você tem uma estadia no imóvel TSP0003 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Bruno Eduardo Benetti
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0003
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Bruno, tudo bem?
+
+Você tem uma estadia no imóvel TSP0003 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Bruno Eduardo Benetti
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0003
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0004 fernando pereira reserva" data-tipo="res">
+ <header><span class="num">08</span><h2>TSP0004</h2><span class="tag ">Reserva</span><span class="dates">03/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Fernando Pereira</span><button class="cp" data-v="Fernando Pereira">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0004</span><button class="cp" data-v="TSP0004">copiar</button></div>
+ <p class="obs">⚠ Mesma pessoa do TSP0022 e TSP0023</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Fernando, tudo bem?
+
+Você tem uma estadia no imóvel TSP0004 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Fernando Pereira
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0004
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Fernando, tudo bem?
+
+Você tem uma estadia no imóvel TSP0004 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Fernando Pereira
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0004
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0005 mônica medeiros gaspar de sousa reserva" data-tipo="res">
+ <header><span class="num">09</span><h2>TSP0005</h2><span class="tag ">Reserva</span><span class="dates">04/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Mônica Medeiros Gaspar de Sousa</span><button class="cp" data-v="Mônica Medeiros Gaspar de Sousa">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0005</span><button class="cp" data-v="TSP0005">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Mônica, tudo bem?
+
+Você tem uma estadia no imóvel TSP0005 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Mônica Medeiros Gaspar de Sousa
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0005
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Mônica, tudo bem?
+
+Você tem uma estadia no imóvel TSP0005 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Mônica Medeiros Gaspar de Sousa
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0005
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0007 magno pedro salviano de morais reserva" data-tipo="res">
+ <header><span class="num">10</span><h2>TSP0007</h2><span class="tag ">Reserva</span><span class="dates">06/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Magno Pedro Salviano de Morais</span><button class="cp" data-v="Magno Pedro Salviano de Morais">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0007</span><button class="cp" data-v="TSP0007">copiar</button></div>
+ <p class="obs">⚠ 2ª reserva no mesmo imóvel</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Magno, tudo bem?
+
+Você tem uma estadia no imóvel TSP0007 da Seazone (check-in 06/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Magno Pedro Salviano de Morais
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0007
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Magno, tudo bem?
+
+Você tem uma estadia no imóvel TSP0007 da Seazone (check-in 06/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Magno Pedro Salviano de Morais
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0007
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0009 peter peter reserva" data-tipo="res">
+ <header><span class="num">11</span><h2>TSP0009</h2><span class="tag ">Reserva</span><span class="dates">06/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Peter Peter</span><button class="cp" data-v="Peter Peter">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0009</span><button class="cp" data-v="TSP0009">copiar</button></div>
+ <p class="obs">⚠ 2ª reserva no mesmo imóvel</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Peter, tudo bem?
+
+Você tem uma estadia no imóvel TSP0009 da Seazone (check-in 06/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Peter Peter
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0009
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Peter, tudo bem?
+
+Você tem uma estadia no imóvel TSP0009 da Seazone (check-in 06/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Peter Peter
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0009
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0018 renato francisco kremer reserva" data-tipo="res">
+ <header><span class="num">12</span><h2>TSP0018</h2><span class="tag ">Reserva</span><span class="dates">04/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Renato Francisco Kremer</span><button class="cp" data-v="Renato Francisco Kremer">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0018</span><button class="cp" data-v="TSP0018">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Renato, tudo bem?
+
+Você tem uma estadia no imóvel TSP0018 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Renato Francisco Kremer
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0018
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Renato, tudo bem?
+
+Você tem uma estadia no imóvel TSP0018 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Renato Francisco Kremer
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0018
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0019 ajam participações ltda reserva" data-tipo="res">
+ <header><span class="num">13</span><h2>TSP0019</h2><span class="tag ">Reserva</span><span class="dates">04/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">AJAM Participações Ltda</span><button class="cp" data-v="AJAM Participações Ltda">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0019</span><button class="cp" data-v="TSP0019">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá, tudo bem?
+
+Você tem uma estadia no imóvel TSP0019 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: AJAM Participações Ltda
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0019
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá, tudo bem?
+
+Você tem uma estadia no imóvel TSP0019 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: AJAM Participações Ltda
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0019
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0020 wsp empreendimentos e participações ltda reserva" data-tipo="res">
+ <header><span class="num">14</span><h2>TSP0020</h2><span class="tag ">Reserva</span><span class="dates">06/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">WSP Empreendimentos e Participações Ltda</span><button class="cp" data-v="WSP Empreendimentos e Participações Ltda">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0020</span><button class="cp" data-v="TSP0020">copiar</button></div>
+ <p class="obs">⚠ 2ª reserva no mesmo imóvel</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá, tudo bem?
+
+Você tem uma estadia no imóvel TSP0020 da Seazone (check-in 06/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: WSP Empreendimentos e Participações Ltda
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0020
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá, tudo bem?
+
+Você tem uma estadia no imóvel TSP0020 da Seazone (check-in 06/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: WSP Empreendimentos e Participações Ltda
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0020
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0022 fernando pereira reserva" data-tipo="res">
+ <header><span class="num">15</span><h2>TSP0022</h2><span class="tag ">Reserva</span><span class="dates">03/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Fernando Pereira</span><button class="cp" data-v="Fernando Pereira">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0022</span><button class="cp" data-v="TSP0022">copiar</button></div>
+ <p class="obs">⚠ Mesma pessoa do TSP0004 e TSP0023</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Fernando, tudo bem?
+
+Você tem uma estadia no imóvel TSP0022 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Fernando Pereira
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0022
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Fernando, tudo bem?
+
+Você tem uma estadia no imóvel TSP0022 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Fernando Pereira
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0022
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0023 fernando pereira reserva" data-tipo="res">
+ <header><span class="num">16</span><h2>TSP0023</h2><span class="tag ">Reserva</span><span class="dates">03/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Fernando Pereira</span><button class="cp" data-v="Fernando Pereira">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0023</span><button class="cp" data-v="TSP0023">copiar</button></div>
+ <p class="obs">⚠ Mesma pessoa do TSP0004 e TSP0022</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Fernando, tudo bem?
+
+Você tem uma estadia no imóvel TSP0023 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Fernando Pereira
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0023
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Fernando, tudo bem?
+
+Você tem uma estadia no imóvel TSP0023 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Fernando Pereira
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0023
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0025 matheus ambrosi reserva" data-tipo="res">
+ <header><span class="num">17</span><h2>TSP0025</h2><span class="tag ">Reserva</span><span class="dates">03/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Matheus Ambrosi</span><button class="cp" data-v="Matheus Ambrosi">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0025</span><button class="cp" data-v="TSP0025">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Matheus, tudo bem?
+
+Você tem uma estadia no imóvel TSP0025 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Matheus Ambrosi
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0025
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Matheus, tudo bem?
+
+Você tem uma estadia no imóvel TSP0025 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Matheus Ambrosi
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0025
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0029 alencar silvestre reserva" data-tipo="res">
+ <header><span class="num">18</span><h2>TSP0029</h2><span class="tag ">Reserva</span><span class="dates">04/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Alencar Silvestre</span><button class="cp" data-v="Alencar Silvestre">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0029</span><button class="cp" data-v="TSP0029">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Alencar, tudo bem?
+
+Você tem uma estadia no imóvel TSP0029 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Alencar Silvestre
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0029
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Alencar, tudo bem?
+
+Você tem uma estadia no imóvel TSP0029 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Alencar Silvestre
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0029
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0030 gustavo kremer reserva" data-tipo="res">
+ <header><span class="num">19</span><h2>TSP0030</h2><span class="tag ">Reserva</span><span class="dates">03/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Gustavo Kremer</span><button class="cp" data-v="Gustavo Kremer">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0030</span><button class="cp" data-v="TSP0030">copiar</button></div>
+ 
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Gustavo, tudo bem?
+
+Você tem uma estadia no imóvel TSP0030 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Gustavo Kremer
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0030
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Gustavo, tudo bem?
+
+Você tem uma estadia no imóvel TSP0030 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Gustavo Kremer
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0030
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0020 wsp empreendimentos e participações ltda reserva" data-tipo="res">
+ <header><span class="num">20</span><h2>TSP0020</h2><span class="tag ">Reserva</span><span class="dates">07/12 → 08/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">WSP Empreendimentos e Participações Ltda</span><button class="cp" data-v="WSP Empreendimentos e Participações Ltda">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">08/12/2026</span><button class="cp" data-v="08/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0020</span><button class="cp" data-v="TSP0020">copiar</button></div>
+ <p class="obs">⚠ 3ª reserva no mesmo imóvel</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá, tudo bem?
+
+Você tem uma estadia no imóvel TSP0020 da Seazone (check-in 07/12/2026, check-out 08/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: WSP Empreendimentos e Participações Ltda
+• Data do Checkout: 08/12/2026
+• Código do Imóvel: TSP0020
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá, tudo bem?
+
+Você tem uma estadia no imóvel TSP0020 da Seazone (check-in 07/12/2026, check-out 08/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: WSP Empreendimentos e Participações Ltda
+• Data do Checkout: 08/12/2026
+• Código do Imóvel: TSP0020
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0017 michael fett reserva" data-tipo="res">
+ <header><span class="num">21</span><h2>TSP0017</h2><span class="tag ">Reserva</span><span class="dates">06/12 → 15/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Michael Fett</span><button class="cp" data-v="Michael Fett">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">15/12/2026</span><button class="cp" data-v="15/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0017</span><button class="cp" data-v="TSP0017">copiar</button></div>
+ <p class="obs">⚠ Veio do TSP0011</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Michael, tudo bem?
+
+Você tem uma estadia no imóvel TSP0017 da Seazone (check-in 06/12/2026, check-out 15/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Michael Fett
+• Data do Checkout: 15/12/2026
+• Código do Imóvel: TSP0017
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Michael, tudo bem?
+
+Você tem uma estadia no imóvel TSP0017 da Seazone (check-in 06/12/2026, check-out 15/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Michael Fett
+• Data do Checkout: 15/12/2026
+• Código do Imóvel: TSP0017
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0001 jaqueline hoffmann uso do proprietário" data-tipo="owner">
+ <header><span class="num">22</span><h2>TSP0001</h2><span class="tag tag-o">Uso do proprietário</span><span class="dates">04/12 → 09/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Jaqueline Hoffmann</span><button class="cp" data-v="Jaqueline Hoffmann">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">09/12/2026</span><button class="cp" data-v="09/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0001</span><button class="cp" data-v="TSP0001">copiar</button></div>
+ <p class="obs">⚠ Quem se hospeda é o irmão, Ricardo. Nome da reserva: proprietária</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Jaqueline, tudo bem?
+
+Você tem uma estadia no imóvel TSP0001 da Seazone (check-in 04/12/2026, check-out 09/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Jaqueline Hoffmann
+• Data do Checkout: 09/12/2026
+• Código do Imóvel: TSP0001
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Jaqueline, tudo bem?
+
+Você tem uma estadia no imóvel TSP0001 da Seazone (check-in 04/12/2026, check-out 09/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Jaqueline Hoffmann
+• Data do Checkout: 09/12/2026
+• Código do Imóvel: TSP0001
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0008 ronaldo bacconi uso do proprietário" data-tipo="owner">
+ <header><span class="num">23</span><h2>TSP0008</h2><span class="tag tag-o">Uso do proprietário</span><span class="dates">01/12 → 05/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Ronaldo Bacconi</span><button class="cp" data-v="Ronaldo Bacconi">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">05/12/2026</span><button class="cp" data-v="05/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0008</span><button class="cp" data-v="TSP0008">copiar</button></div>
+ <p class="obs">⚠ Uso do proprietário</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Ronaldo, tudo bem?
+
+Você tem uma estadia no imóvel TSP0008 da Seazone (check-in 01/12/2026, check-out 05/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Ronaldo Bacconi
+• Data do Checkout: 05/12/2026
+• Código do Imóvel: TSP0008
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Ronaldo, tudo bem?
+
+Você tem uma estadia no imóvel TSP0008 da Seazone (check-in 01/12/2026, check-out 05/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Ronaldo Bacconi
+• Data do Checkout: 05/12/2026
+• Código do Imóvel: TSP0008
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0012 marcelo augusto flores marinho uso do proprietário" data-tipo="owner">
+ <header><span class="num">24</span><h2>TSP0012</h2><span class="tag tag-o">Uso do proprietário</span><span class="dates">04/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Marcelo Augusto Flores Marinho</span><button class="cp" data-v="Marcelo Augusto Flores Marinho">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0012</span><button class="cp" data-v="TSP0012">copiar</button></div>
+ <p class="obs">⚠ Uso do proprietário</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Marcelo, tudo bem?
+
+Você tem uma estadia no imóvel TSP0012 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Marcelo Augusto Flores Marinho
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0012
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Marcelo, tudo bem?
+
+Você tem uma estadia no imóvel TSP0012 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Marcelo Augusto Flores Marinho
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0012
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0014 gianpaolo cicarelli morselli uso do proprietário" data-tipo="owner">
+ <header><span class="num">25</span><h2>TSP0014</h2><span class="tag tag-o">Uso do proprietário</span><span class="dates">04/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Gianpaolo Cicarelli Morselli</span><button class="cp" data-v="Gianpaolo Cicarelli Morselli">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0014</span><button class="cp" data-v="TSP0014">copiar</button></div>
+ <p class="obs">⚠ Uso do proprietário</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Gianpaolo, tudo bem?
+
+Você tem uma estadia no imóvel TSP0014 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Gianpaolo Cicarelli Morselli
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0014
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Gianpaolo, tudo bem?
+
+Você tem uma estadia no imóvel TSP0014 da Seazone (check-in 04/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Gianpaolo Cicarelli Morselli
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0014
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0016 gina maria borges ramos uso do proprietário" data-tipo="owner">
+ <header><span class="num">26</span><h2>TSP0016</h2><span class="tag tag-o">Uso do proprietário</span><span class="dates">01/12 → 11/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Gina Maria Borges Ramos</span><button class="cp" data-v="Gina Maria Borges Ramos">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">11/12/2026</span><button class="cp" data-v="11/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0016</span><button class="cp" data-v="TSP0016">copiar</button></div>
+ <p class="obs">⚠ Uso do proprietário</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Gina, tudo bem?
+
+Você tem uma estadia no imóvel TSP0016 da Seazone (check-in 01/12/2026, check-out 11/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Gina Maria Borges Ramos
+• Data do Checkout: 11/12/2026
+• Código do Imóvel: TSP0016
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Gina, tudo bem?
+
+Você tem uma estadia no imóvel TSP0016 da Seazone (check-in 01/12/2026, check-out 11/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Gina Maria Borges Ramos
+• Data do Checkout: 11/12/2026
+• Código do Imóvel: TSP0016
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0026 leandro bertolo guariento uso do proprietário" data-tipo="owner">
+ <header><span class="num">27</span><h2>TSP0026</h2><span class="tag tag-o">Uso do proprietário</span><span class="dates">04/12 → 06/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Leandro Bertolo Guariento</span><button class="cp" data-v="Leandro Bertolo Guariento">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">06/12/2026</span><button class="cp" data-v="06/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0026</span><button class="cp" data-v="TSP0026">copiar</button></div>
+ <p class="obs">⚠ Uso do proprietário</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Leandro, tudo bem?
+
+Você tem uma estadia no imóvel TSP0026 da Seazone (check-in 04/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Leandro Bertolo Guariento
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0026
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Leandro, tudo bem?
+
+Você tem uma estadia no imóvel TSP0026 da Seazone (check-in 04/12/2026, check-out 06/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Leandro Bertolo Guariento
+• Data do Checkout: 06/12/2026
+• Código do Imóvel: TSP0026
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article>
+<article class="card" data-q="tsp0028 bruno leme da cunha uso do proprietário" data-tipo="owner">
+ <header><span class="num">28</span><h2>TSP0028</h2><span class="tag tag-o">Uso do proprietário</span><span class="dates">03/12 → 07/12</span></header>
+ <h3>Campos de identificação do formulário</h3>
+ <div class="f"><span class="fl">Nome do Hóspede *</span><span class="fv">Bruno Leme da Cunha</span><button class="cp" data-v="Bruno Leme da Cunha">copiar</button></div><div class="f"><span class="fl">Data do Checkout *</span><span class="fv">07/12/2026</span><button class="cp" data-v="07/12/2026">copiar</button></div><div class="f"><span class="fl">Código do Imóvel</span><span class="fv">TSP0028</span><button class="cp" data-v="TSP0028">copiar</button></div>
+ <p class="obs">⚠ Uso do proprietário</p>
+ <div class="actions"><a class="btn" href="https://app.pipefy.com/public/form/uTid74QB" target="_blank" rel="noopener">Abrir formulário de cliente oculto ↗</a><button class="btn2 cp" data-v="Olá Bruno, tudo bem?
+
+Você tem uma estadia no imóvel TSP0028 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Bruno Leme da Cunha
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0028
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.">Copiar mensagem pronta</button></div>
+ <details><summary>Ver mensagem</summary><pre>Olá Bruno, tudo bem?
+
+Você tem uma estadia no imóvel TSP0028 da Seazone (check-in 03/12/2026, check-out 07/12/2026) e, para ajudar a promover a excelência dentro da empresa, precisamos de um apoio seu no nosso processo de Hóspede Oculto! 😊
+
+É bem simples, basta preencher este formulário:
+https://app.pipefy.com/public/form/uTid74QB
+
+Para identificar a sua estadia, preencha assim:
+• Nome do Hóspede: Bruno Leme da Cunha
+• Data do Checkout: 07/12/2026
+• Código do Imóvel: TSP0028
+
+🔍 Pedimos que seja bem detalhista e dê o feedback sincero do estado atual do imóvel!
+🕵️ Por se tratar de uma avaliação oculta, é fundamental que o contato seja exclusivamente comigo.
+⚠️ É importante que essa informação não seja revelada ao seu anfitrião, a fim de manter a integridade da avaliação.
+
+Caso tenha qualquer dúvida, me acione, mas não esqueça de preencher o formulário.</pre></details>
+</article></div>
+
+</div>
+<script>
+document.addEventListener('click',ev=>{const b=ev.target.closest('.cp');if(!b)return;const v=b.dataset.v;const done=()=>{const t=b.textContent;b.textContent='copiado ✓';b.classList.add('ok');setTimeout(()=>{b.textContent=t;b.classList.remove('ok')},1400)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(done,()=>fb(v,done))}else fb(v,done)});
+function fb(v,done){const t=document.createElement('textarea');t.value=v;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){}t.remove()}
+let filt='all';const q=document.getElementById('q');
+function apply(){const s=q.value.trim().toLowerCase();document.querySelectorAll('.card').forEach(c=>{c.hidden=!((filt==='all'||c.dataset.tipo===filt)&&(!s||c.dataset.q.includes(s)))})}
+q.addEventListener('input',apply);document.querySelectorAll('.bar button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.bar button').forEach(x=>x.classList.remove('on'));b.classList.add('on');filt=b.dataset.f;apply()}));
+</script></body></html>
